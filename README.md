@@ -43,3 +43,14 @@ Open the local URL printed by Vite (usually `http://localhost:5173`). Vite forwa
 - `GET /api/orders/{reference}` — retrieves a demo receipt while the Java service is running.
 
 Demo receipts are kept in memory and disappear when the service stops. Checkout does not take payment or save customer details.
+
+## Host with Docker on Render
+
+The root `Dockerfile` builds the Vite frontend and Spring Boot API into one image, so the page and `/api` endpoints share one URL.
+
+1. Push this repository to GitHub.
+2. Sign in to Render and connect your GitHub account.
+3. Choose **New > Blueprint**, select this repository, and deploy the service from `render.yaml`.
+4. Open the `onrender.com` URL shown for the service.
+
+The included free service may pause after inactivity. Demo orders are held in memory and disappear if the service restarts.

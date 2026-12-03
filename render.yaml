@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: decathlon-smart-description
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
