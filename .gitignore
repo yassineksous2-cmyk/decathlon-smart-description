@@ -1,0 +1,12 @@
+node_modules/
+dist/
+backend/target/
+.tools/
+.idea/
+*.iml
+
+.env
+.env.*
+!.env.example
+gh.cmd
+.vscode/

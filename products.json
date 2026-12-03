@@ -1,0 +1,119 @@
+{
+  "products": [
+    {
+      "id": "artengo-socks",
+      "type": "socks",
+      "brand": "ARTENGO",
+      "name": "RS 100 Tennis Socks",
+      "categoryLabel": "Tennis · 3 pairs",
+      "price": 3.99,
+      "priceNote": "Challenge reference · price per 3-pair pack",
+      "image": "image/socks.jfif",
+      "imageAlt": "Black Artengo tennis socks shown as a multipack",
+      "visualLabel": "THE EVERYDAY ESSENTIAL",
+      "simpleDescription": "A comfortable everyday tennis sock with extra cushioning under the heel, toes and sole. Comes as a pack of three pairs.",
+      "technicalDescription": "The terry knit reinforces the heel, toes and sole for comfort and resistance. The cotton-rich blend is 79% cotton, 18% polyester, 2% polyamide and 1% elastane.",
+      "features": ["Pack of 3 pairs", "Cushioned underfoot", "Cotton-rich fabric"],
+      "audienceCopy": {
+        "beginner": "New to tennis? These soft, cotton-rich socks make an easy everyday choice, with extra cushioning beneath your foot.",
+        "regular": "For regular court sessions, terry-knit zones under the heel, toes and sole add comfort where your foot meets the shoe.",
+        "expert": "The RS 100 is a three-pair tennis sock with 79% cotton and reinforced terry knit at the heel, toes and sole."
+      },
+      "focusOptions": [
+        { "value": "comfort", "label": "Comfort" },
+        { "value": "resistance", "label": "Resistance" },
+        { "value": "value", "label": "Everyday value" }
+      ],
+      "focusCopy": {
+        "comfort": "Choose it if a cushioned feel underfoot matters most to you.",
+        "resistance": "The terry knit adds extra material in high-contact areas for added resistance.",
+        "value": "One pack gives you three pairs to rotate between practices."
+      },
+      "composition": "79% cotton · 18% polyester · 2% polyamide · 1% elastane",
+      "sizes": ["35–38", "39–42", "43–46", "47–50"],
+      "sizeGuide": [
+        { "min": 35, "max": 38, "label": "35–38" },
+        { "min": 39, "max": 42, "label": "39–42" },
+        { "min": 43, "max": 46, "label": "43–46" },
+        { "min": 47, "max": 50, "label": "47–50" }
+      ],
+      "care": "Wash on a delicate cycle. Wash before first use."
+    },
+    {
+      "id": "van-rysel-grvl-af",
+      "type": "bike",
+      "brand": "VAN RYSEL",
+      "name": "GRVL AF Gravel Bike",
+      "categoryLabel": "Gravel · GRVL AF",
+      "price": 1149.99,
+      "priceNote": "Challenge reference · check the current store price",
+      "image": "image/bike.jfif",
+      "imageAlt": "Van Rysel gravel bike with a light frame and wide tyres",
+      "visualLabel": "BUILT FOR THE WAY OUT",
+      "simpleDescription": "A comfortable, versatile gravel bike for regular rides on mixed paths and your first bikepacking adventures.",
+      "technicalDescription": "The aluminium GRVL AF pairs a carbon fork with a 1×12 SRAM Apex drivetrain, hydraulic disc brakes and 45 mm Hutchinson Touareg tyres. The frame and fork accept tyres up to 50 mm.",
+      "features": ["6061 aluminium frame", "SRAM Apex 1×12", "45 mm gravel tyres"],
+      "audienceCopy": {
+        "beginner": "New to gravel? The GRVL AF is built for regular rides on roads and smaller paths, with a comfortable, versatile feel.",
+        "regular": "For regular mixed-surface rides, the aluminium frame, carbon fork and 45 mm tyres balance comfort and capability.",
+        "expert": "GRVL AF aluminium frame, carbon fork, SRAM Apex 1×12, hydraulic disc brakes and 45 mm Hutchinson Touareg tyres."
+      },
+      "focusOptions": [
+        { "value": "comfort", "label": "Comfort" },
+        { "value": "control", "label": "Control" },
+        { "value": "adventure", "label": "Adventure" }
+      ],
+      "focusCopy": {
+        "comfort": "Its gravel geometry and carbon fork help smooth out the feel of rougher paths.",
+        "control": "Hydraulic disc brakes and wide tyres help you stay composed as the surface changes.",
+        "adventure": "Fork mounts and luggage compatibility help prepare it for longer rides and first bikepacking trips."
+      },
+      "frame": "6061 double-butted aluminium",
+      "fork": "Carbon fork with luggage mounts",
+      "drivetrain": "SRAM Apex 1×12",
+      "brakes": "Hydraulic disc brakes",
+      "tyres": "Hutchinson Touareg · 45 mm",
+      "maximumTyre": "Up to 50 mm",
+      "weight": "10.88 kg · size M",
+      "frameSizes": ["XS", "S", "M", "L", "XL"],
+      "sizeNote": "Use the current Van Rysel size chart to choose your frame. A store fitting can help confirm the fit.",
+      "rides": {
+        "gravel": {
+          "label": "Gravel loop",
+          "title": "Where tarmac turns to trail",
+          "description": "The 45 mm tyres and comfortable gravel geometry are suited to regular rides that mix smooth roads with firm, smaller paths.",
+          "accessories": [
+            { "name": "Puncture repair kit", "reason": "Be ready for a flat when you are away from home." },
+            { "name": "Compact mini pump", "reason": "Get the tyre back up to pressure after a repair." },
+            { "name": "Cycling bottle", "reason": "Keep water within easy reach on longer loops." }
+          ]
+        },
+        "bikepacking": {
+          "label": "First bikepacking trip",
+          "title": "Pack light and take the long way",
+          "description": "Start with a short overnight route. The fork has mounts for extra bottles or small bags, and the frame and fork are compatible with luggage accessories.",
+          "accessories": [
+            { "name": "Frame bag", "reason": "Carry small essentials without a bulky backpack." },
+            { "name": "Bottle cage", "reason": "Use a fork mount for extra water on the route." },
+            { "name": "Compact repair tool", "reason": "Handle common adjustments while travelling." }
+          ]
+        },
+        "mixed": {
+          "label": "Long mixed route",
+          "title": "Make a day of it",
+          "description": "For a longer outing, plan for changing surfaces and a few stops. The 45 mm tyres balance smooth rolling with grip on firm gravel.",
+          "accessories": [
+            { "name": "Cycling helmet", "reason": "Add a helmet that fits and meets your local safety rules." },
+            { "name": "Cycling bottle", "reason": "Carry enough water for the length of your ride." },
+            { "name": "Rear saddle bag", "reason": "Keep snacks and a spare tube close by." }
+          ]
+        }
+      },
+      "care": [
+        "Clean off mud and dust after a ride, especially after wet or rough terrain.",
+        "Check tyre pressure and brake function before each outing.",
+        "After washing, dry the bike and lubricate the drivetrain as needed."
+      ]
+    }
+  ]
+}
